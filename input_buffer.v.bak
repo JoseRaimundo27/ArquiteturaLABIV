@@ -1,0 +1,10 @@
+module input_buffer (
+    input  wire        clk,
+    input  wire        rst,
+    input  wire [7:0]  data_in,
+    input  wire        write_en,
+    output wire [7:0]  data_out,
+    output wire        buf_ready
+);
+
+endmodule;

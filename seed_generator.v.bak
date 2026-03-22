@@ -1,0 +1,10 @@
+module seed_generator (
+    input  wire        clk,
+    input  wire        rst,
+    input  wire        seed_load,
+    input  wire [7:0]  seed_data,
+    output wire [7:0]  seed,
+    output wire        seed_ready
+);
+
+endmodule;
